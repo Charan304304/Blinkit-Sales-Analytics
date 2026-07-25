@@ -2,11 +2,7 @@
 
 An interactive **Power BI dashboard** built to analyze Blinkit grocery sales performance using **Power BI**, **Power Query**, and **DAX**.
 
----
 
-# Dashboard Preview
-
-![Dashboard](Images/dashboard.png)
 
 ---
 
@@ -73,13 +69,7 @@ The dataset contains information about:
 - Clustered Column Chart
 - Line Chart
 
-### Interactive Features
 
-- Dynamic Filters
-- Report Tooltips
-- Drill-through Pages
-- Navigation Buttons
-- Bookmarks
 
 ---
 
@@ -120,13 +110,11 @@ Blinkit-Sales-Analytics/
 
 # Dashboard Pages
 
-## Main Dashboard
 
-![Dashboard](Images/dashboard.png)
 
 ## Business Insights
 
-![Insights](Images/insights-page.png)
+![Insights](Images/Image-6.png)
 
 ## Product Analysis
 
